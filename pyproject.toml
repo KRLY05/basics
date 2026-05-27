@@ -1,0 +1,31 @@
+[project]
+name = "basics"
+version = "0.1.0"
+description = "A FastAPI and FastHTML full-stack boilerplate."
+readme = "README.md"
+requires-python = ">=3.14.5"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "duckdb",
+    "python-fasthtml",
+    "plotly",
+    "numpy",
+    "polars",
+    "pyarrow",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "httpx",
+    "ruff",
+]
+
+[tool.ruff]
+line-length = 88
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
